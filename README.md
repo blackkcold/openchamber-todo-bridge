@@ -1,7 +1,7 @@
 # OpenChamber Todo Bridge
 
 [![Release](https://img.shields.io/github/v/release/blackkcold/openchamber-todo-bridge?display_name=tag)](https://github.com/blackkcold/openchamber-todo-bridge/releases)
-[![License](https://img.shields.io/github/license/blackkcold/openchamber-todo-bridge)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 ![OpenChamber 2.0.4+](https://img.shields.io/badge/OpenChamber-2.0.4%2B-6c5ce7)
 
 Visualize OpenCode todos in OpenChamber: a live task tree for the current session and a full-screen board for work across sessions. The agent owns the todo list; the UI is read-only.
@@ -337,4 +337,4 @@ target model before and after a change.
 
 ## License
 
-[MIT](LICENSE)
+The original work in the current development branch is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE), a source-available license, not an OSI-approved open-source license. Previously released versions remain under the licenses shipped with those versions. Third-party components remain under their original licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the bundled OpenChamber SDK. No rights in third-party trademarks or artwork are granted by this license.
