@@ -10,6 +10,16 @@ Visualize OpenCode todos in OpenChamber: a live task tree for the current sessio
 | --- | --- | --- |
 | <img src="docs/screenshots/work-status.png" alt="Todo checklist in Work Status" width="280"> | <img src="docs/screenshots/rail-panel.png" alt="Hierarchical todo tree in the rail panel" width="280"> | <img src="docs/screenshots/task-board.png" alt="Cross-session work queue with task details" width="280"> |
 
+## Who it is for / 使用场景
+
+- **Follow a long AI coding session:** see the current task's nested subtasks, declared phases and unfinished dependencies in Work Status or the rail panel.
+- **Find unfinished work across sessions:** open the full-screen task board to review blocked and in-progress sessions, instead of hunting through chat histories. The board is not a task runner or independent agent scheduler.
+- **Resume after a context change:** read the current list with `todoread`; the extension restores `todowrite` / `todoread` for OpenCode v2. The agent owns changes to that list.
+
+**中文**：这是 OpenCode v2 的待办任务树和 OpenChamber 跨会话任务看板扩展，可查看子任务、阶段和依赖关系，按受阻/进行中筛选，并回到对应会话。适合追踪长时间编程、多分支研发或发布检查；不是自动执行任务的调度器。任务清单由 Agent 维护，UI 不直接编辑清单，归档和可选分类属于独立操作。
+
+[Install / 安装](#install) · [Coexistence with built-in Tasks](#coexistence-with-openchambers-built-in-tasks) · [Compatibility & permissions](#compatibility--permissions)
+
 ## Features
 
 - Restores `todowrite` / `todoread` for OpenCode v2 and displays session todos in OpenChamber.
@@ -26,7 +36,11 @@ In OpenChamber, open **Settings → Extensions**, paste this repository URL, sel
 https://github.com/blackkcold/openchamber-todo-bridge
 ```
 
-Send a message in an OpenCode session to start using the todo tools. To pin a version, append a release tag such as `#v1.2.0` to the URL.
+Verify the source is `blackkcold/openchamber-todo-bridge`. The [manifest](package.json) declares OpenChamber 2.0.4+; the packaged panel, board and Work Status pages are already included. Install from the connected web or desktop host using the [official OpenChamber extension guide](https://docs.openchamber.dev/extensions/). Read the requested filesystem and session permissions before enabling it. The bundled OpenCode companion plugin writes task data and does not replace your external issue tracker.
+
+Send a message in an OpenCode v2 session to start using the todo tools, then open the **Todos** section in Work Status or **任务总览** in the sidebar Pages. From an active agent session, `todoread` returns its stored list; it is not an external MCP service. To pin a version, append an existing [release tag](https://github.com/blackkcold/openchamber-todo-bridge/releases), such as `#v1.2.0`, to the URL.
+
+中文：打开 **设置 → 扩展** 粘贴上方地址，核对作者后批准所需权限，再进入已有 OpenCode v2 会话；从 Work Status 的 Todos 或侧边栏的「任务总览」查看。默认不需要模型调用才能显示任务；可选 Small Model 分类可能产生额外 token 用量，详见权限说明。[官方中文安装指南](https://docs.openchamber.dev/zh-cn/extensions/)。
 
 ### v1.3.1 — injection without consecutive user turns
 
